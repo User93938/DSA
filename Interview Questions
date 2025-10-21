@@ -1,0 +1,21 @@
+1) What is DSA according to you?
+
+    “A data structure is simply a way to organize and store data so that it can be used efficiently.
+    There are two main types — linear and non-linear. Linear ones like arrays, linked lists, stacks, and queues store data one after another, 
+    while non-linear ones like trees and graphs store data in a hierarchical or connected way.
+
+    Each data structure has its own purpose — for example, I use arrays when I know the size in advance, linked lists when I need dynamic memory, 
+    stacks for backtracking, queues for scheduling, and hash maps for quick searching.
+    Choosing the right data structure improves performance and makes the program more optimized and easier to maintain.”
+
+2) Can you give me the real time examples of the DSA?
+
+  “Sure! In my projects, I’ve used data structures quite extensively.
+  For example, in my e-commerce website, I used HashMaps to store and retrieve product details quickly — where each product ID was a key and its description,
+  price, and stock count were the values. This made searching and filtering products extremely fast for the user.
+
+  In my AI-based chess training application, I used a Queue to manage real-time move requests between players and the AI engine,
+  ensuring smooth turn-by-turn processing. I also used Arrays and 2D matrices to represent the chessboard state efficiently.
+
+  So, depending on the requirement — whether it’s fast lookups, sequential processing, or structured data storage 
+  — I choose the right data structure to improve performance and reliability.”
